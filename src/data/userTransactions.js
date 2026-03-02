@@ -1,0 +1,55 @@
+import {
+    ShoppingBag,
+    Car,
+    Coffee,
+    Smartphone,
+    Home,
+} from "lucide-react";
+
+export const userTransactions = [
+    {
+        id: "1",
+        icon: ShoppingBag,
+        name: "Shopping",
+        date: "Feb 13, 2026",
+        amount: -124.5,
+        status: "completed",
+        categoryColor: "bg-pink-100 text-pink-600",
+    },
+    {
+        id: "2",
+        icon: Car,
+        name: "Transport",
+        date: "Feb 12, 2026",
+        amount: -35.0,
+        status: "completed",
+        categoryColor: "bg-blue-100 text-blue-600",
+    },
+    {
+        id: "3",
+        icon: Coffee,
+        name: "Coffee & Breakfast",
+        date: "Feb 11, 2026",
+        amount: -18.75,
+        status: "completed",
+        categoryColor: "bg-amber-100 text-amber-600",
+    },
+    {
+        id: "4",
+        icon: Smartphone,
+        name: "Subscription Payment",
+        date: "Feb 10, 2026",
+        amount: -9.99,
+        status: "pending",
+        categoryColor: "bg-indigo-100 text-indigo-600",
+    },
+    {
+        id: "5",
+        icon: Home,
+        name: "Rent Received",
+        date: "Feb 9, 2026",
+        amount: 1200.0,
+        status: "completed",
+        categoryColor: "bg-green-100 text-green-600",
+    },
+];
